@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\e2e",
+    "\\e2e\\src",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\add-evaluator-position",
+    "\\src\\app\\choose-evaluator",
+    "\\src\\app\\edit-position",
+    "\\src\\app\\home",
+    "\\src\\app\\record-rtc",
+    "\\src\\app\\_models"
+  ],
+  "SelectedNode": "\\src\\app\\record-rtc\\record-rtc.component.ts",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-create-evaluator.component",
+      "appliesTo": "src/app/create-evaluator/create-evaluator.component.html",
+      "type": "launch"
+    }
+  ]
+}
